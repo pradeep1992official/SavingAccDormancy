@@ -1,0 +1,13 @@
+Step 1 : install the Jupyter Notebook in the local folder 
+	& "$env:USERPROFILE\anaconda3\python.exe" -m notebook
+	In the browser, select New → Jupyter Notebook -> select Kernel as Python 3 to create your first notebook.
+
+Step 2 : Create a notebook named 01_data_inspection.ipynb. In your first cell, load the original CSV and check its shape
+	import pandas as pd
+
+	df = pd.read_csv("your_dataset.csv", dtype={"customer_id": "string"})
+	print("Rows and columns:", df.shape)
+	print("Columns:", df.columns.tolist())
+
+& "$env:USERPROFILE\anaconda3\python.exe" -m streamlit run app.py
+

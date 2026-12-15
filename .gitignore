@@ -1,0 +1,6 @@
+.env
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+anaconda_projects/
