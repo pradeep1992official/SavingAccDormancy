@@ -12,7 +12,7 @@ This project estimates 90-day churn risk for savings account customers. It compa
 | [MySQL schema](sql/schema.sql) | Database and table setup, plus verification queries |
 | [Streamlit app](app.py) | Observed churn charts, ranked risk report, CSV download, and single-customer prediction |
 | [Project report](docs/Churn_Project_Report.docx) | Methodology, results, and limitations |
-| [Presentation](docs/Churn_Project_Presentation.pptx) | Project walkthrough and findings |
+| [Presentation](docs/Churn_Project_Presentation_Redesigned.pptx) | Project walkthrough and findings |
 
 ## Layout
 
